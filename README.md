@@ -16,10 +16,10 @@
 </p>
 
 <!-- ─────────────── CONTACT BAR ─────────────── -->
-<!-- ✏️ Sustituye TU_EMAIL, TU_LINKEDIN y TU_TELEFONO por tus datos reales -->
 <p align="center">
-  <a href="mailto:TU_EMAIL"><img src="https://img.shields.io/badge/Email-TU__EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Pablo%20Mart%C3%ADnez%20Fern%C3%A1ndez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" alt="LinkedIn"/></a>
+  <a href="mailto:pablomtecnologia@gmail.com"><img src="https://img.shields.io/badge/Email-pablomtecnologia%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/pablo-martinez-fernandez-204a912a8"><img src="https://img.shields.io/badge/LinkedIn-Pablo%20Mart%C3%ADnez%20Fern%C3%A1ndez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" alt="LinkedIn"/></a>
+  <a href="tel:+34685622925"><img src="https://img.shields.io/badge/Phone-%2B34%20685%20622%20925-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020617" alt="Phone"/></a>
   <img src="https://img.shields.io/badge/Location-Cantabria%20%7C%20Madrid%20(ES)-0369A1?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=020617" alt="Location"/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20opportunities-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=020617" alt="Open to opportunities"/>
 </p>
@@ -416,12 +416,11 @@ Website for the Pelones Cantabria association. → [pelones-cantabria](https://g
 
 ## 📬 Let's talk
 
-<!-- ✏️ Sustituye TU_EMAIL, TU_LINKEDIN y TU_TELEFONO por tus datos reales -->
 <table align="center">
 <tr>
-<td align="center" width="25%">📧<br/><b>Email</b><br/><a href="mailto:TU_EMAIL">TU_EMAIL</a></td>
-<td align="center" width="25%">💼<br/><b>LinkedIn</b><br/><a href="https://www.linkedin.com/in/TU_LINKEDIN">/in/TU_LINKEDIN</a></td>
-<td align="center" width="25%">📱<br/><b>Phone</b><br/>TU_TELEFONO</td>
+<td align="center" width="25%">📧<br/><b>Email</b><br/><a href="mailto:pablomtecnologia@gmail.com">pablomtecnologia@gmail.com</a></td>
+<td align="center" width="25%">💼<br/><b>LinkedIn</b><br/><a href="https://www.linkedin.com/in/pablo-martinez-fernandez-204a912a8">/in/pablo-martinez-fernandez-204a912a8</a></td>
+<td align="center" width="25%">📱<br/><b>Phone</b><br/><a href="tel:+34685622925">+34 685 622 925</a></td>
 <td align="center" width="25%">📍<br/><b>Location</b><br/>Cantabria · Madrid (Spain)</td>
 </tr>
 </table>
@@ -438,7 +437,7 @@ Soy **Pablo Martínez Fernández**. Trabajo en **Indra** en firmware, automatiza
 
 Antes **diseñé, construí y validé electrónica RF** para programas aeronáuticos y navales (cliente principal: **Hensoldt**) bajo **ECSS** y **MIL-STD-883**, participé en el sistema anti-dron **SkyBlock** de Arquimea y desarrollé **aplicaciones full stack** (Java, Spring Boot, Angular, .NET) para **Osakidetza** y **Sodercan**. Estudio Ingeniería Informática en la UDIMA.
 
-**Busco** proyectos donde el hardware crítico y el software bien hecho se encuentren. **Contacto:** TU_EMAIL · linkedin.com/in/TU_LINKEDIN
+**Busco** proyectos donde el hardware crítico y el software bien hecho se encuentren. **Contacto:** pablomtecnologia@gmail.com · linkedin.com/in/pablo-martinez-fernandez-204a912a8
 
 </details>
 
