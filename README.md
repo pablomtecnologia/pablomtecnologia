@@ -5,7 +5,7 @@
 
 <!-- ─────────────── HERO ─────────────── -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1E3F,75:0369A1,100:22D3EE&height=260&section=header&text=Pablo%20Mart%C3%ADnez%20Fern%C3%A1ndez&fontSize=46&fontColor=E0F2FE&fontAlignY=38&desc=Where%20radar%20hardware%20meets%20clean%20software&descSize=18&descAlignY=58&descAlign=50&animation=fadeIn&stroke=22D3EE&strokeWidth=1" alt="Pablo Martínez Fernández — Where radar hardware meets clean software"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0B1E3F,80:0369A1,100:22D3EE&height=230&section=header&text=Pablo%20Mart%C3%ADnez%20Fern%C3%A1ndez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Where%20radar%20hardware%20meets%20clean%20software&descSize=18&descAlignY=56&animation=fadeIn" alt="Pablo Martínez Fernández — Where radar hardware meets clean software"/>
 </p>
 
 <table align="center" border="0">
@@ -36,8 +36,6 @@ I write the software that talks to RF hardware: Python automation that measures,
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pablomtecnologia&label=Profile%20views&color=0369A1&style=for-the-badge&labelColor=020617" alt="Profile views"/>
-  <a href="https://github.com/pablomtecnologia?tab=followers"><img src="https://img.shields.io/github/followers/pablomtecnologia?label=Followers&style=for-the-badge&color=0369A1&labelColor=020617&logo=github" alt="Followers"/></a>
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-22C55E?style=for-the-badge&labelColor=020617" alt="Open to opportunities"/>
   <img src="https://img.shields.io/badge/Sector-Defence%20%26%20Aerospace-0EA5E9?style=for-the-badge&labelColor=020617" alt="Defence & Aerospace"/>
 </p>
@@ -88,23 +86,16 @@ me = Engineer()
 ## 🛰️ Career as a commit history
 
 ```mermaid
-%%{init: { 'theme': 'dark', 'gitGraph': { 'mainBranchName': 'career', 'showCommitLabel': true } } }%%
-gitGraph
-    commit id: "2017 · Clipeo Telecom · EMF measurement"
-    branch rf-hardware
-    checkout rf-hardware
-    commit id: "2019 · Erzia · RF systems"
-    commit id: "LabVIEW HMIs for test"
-    commit id: "2022 · Arquimea · SkyBlock"
-    checkout career
-    merge rf-hardware id: "HW + SW mindset"
-    branch software
-    checkout software
-    commit id: "2024 · LKS NEXT · Full Stack"
-    commit id: "Osakidetza · Sodercan"
-    checkout career
-    merge software id: "Full picture"
-    commit id: "2025 · Indra · Radar" type: HIGHLIGHT tag: "now"
+flowchart LR
+    A["📶 <b>2017</b><br/>Clipeo Telecom<br/><i>EMF measurement</i>"]:::rf
+    B["🔧 <b>2019</b><br/>Erzia Technologies<br/><i>RF systems · LabVIEW HMIs</i>"]:::rf
+    C["🛡️ <b>2022</b><br/>Arquimea<br/><i>SkyBlock counter-UAS</i>"]:::rf
+    D["💻 <b>2024</b><br/>LKS NEXT<br/><i>Full Stack · Java / Angular</i>"]:::sw
+    E["📡 <b>2025 → now</b><br/>Indra<br/><i>Radar test automation</i>"]:::now
+    A --> B --> C --> D --> E
+    classDef rf  fill:#0B1E3F,stroke:#22D3EE,color:#FFFFFF,stroke-width:1px
+    classDef sw  fill:#0369A1,stroke:#22D3EE,color:#FFFFFF,stroke-width:1px
+    classDef now fill:#22D3EE,stroke:#0369A1,color:#020617,stroke-width:2px
 ```
 
 ---
@@ -219,14 +210,6 @@ gitGraph
 
 ## 🚀 Featured work
 
-<p align="center">
-  <a href="https://github.com/pablomtecnologia/INDRARISE-Distribucion"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=INDRARISE-Distribucion&theme=tokyonight&hide_border=true&bg_color=020617" alt="INDRARISE-Distribucion"/></a>
-  <a href="https://github.com/pablomtecnologia/Portfolio"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=Portfolio&theme=tokyonight&hide_border=true&bg_color=020617" alt="Portfolio"/></a>
-  <br/>
-  <a href="https://github.com/pablomtecnologia/pelones-cantabria"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=pelones-cantabria&theme=tokyonight&hide_border=true&bg_color=020617" alt="pelones-cantabria"/></a>
-  <a href="https://github.com/pablomtecnologia/SPBASKET"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=SPBASKET&theme=tokyonight&hide_border=true&bg_color=020617" alt="SPBASKET"/></a>
-</p>
-
 | | Project | What it does | Stack |
 | :---: | :--- | :--- | :--- |
 | 📡 | **Radar test automation** · *Indra* | Automated measurement, calibration and parameter verification on radar hardware and lab instrumentation. | `Python` `FPGA` `Xilinx VIO` `HIL` |
@@ -240,20 +223,7 @@ gitGraph
 
 ---
 
-## 📊 GitHub analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pablomtecnologia&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=020617&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablomtecnologia&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=020617" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pablomtecnologia&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="Contribution streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pablomtecnologia&bg_color=020617&color=7DD3FC&line=22D3EE&point=E0F2FE&area=true&area_color=0369A1&hide_border=true&custom_title=Contribution%20signal%20%E2%80%94%20last%2031%20days" alt="Contribution activity graph"/>
-</p>
+## 🐍 Contribution signal
 
 <!-- Snake: generated by .github/workflows/snake.yml into the "output" branch -->
 <p align="center">
