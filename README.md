@@ -10,7 +10,7 @@ Versión completa: estética avanzada + contenido detallado (Actualizado 2026)
 
 <!-- Foto personal -->
 <p align="center">
-  <img src="https://i.imgur.com/iOvwcZX.png" width="210" style="border-radius:50%; border:4px solid #1E90FF;" alt="Foto de Pablo"/>
+  <img src="https://imgur.com/gallery/EMNpeI0" width="210" style="border-radius:50%; border:4px solid #1E90FF;" alt="Foto de Pablo"/>
 </p>
 
 <!-- Subtítulo animado -->
