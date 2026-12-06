@@ -1,135 +1,310 @@
-<!-- =========================================================================
-README de perfil — @pablomtecnologia
-Versión modernizada — Sistemas Críticos, Radar/RF, Firmware & Full Stack
-========================================================================= -->
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     Profile README · @pablomtecnologia
+     Pablo Martínez Fernández — Radar/RF Test Automation · Embedded · Full Stack
+     ═══════════════════════════════════════════════════════════════════════════ -->
 
-<!-- Cabecera -->
+<!-- ─────────────── HERO ─────────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Pablo%20Mart%C3%ADnez%20Fern%C3%A1ndez&fontSize=38&fontColor=FFFFFF&fontAlignY=36&animation=twinkling" alt="Cabecera de Pablo Martínez Fernández"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1E3F,75:0369A1,100:22D3EE&height=260&section=header&text=Pablo%20Mart%C3%ADnez%20Fern%C3%A1ndez&fontSize=46&fontColor=E0F2FE&fontAlignY=38&desc=Where%20radar%20hardware%20meets%20clean%20software&descSize=18&descAlignY=58&descAlign=50&animation=fadeIn&stroke=22D3EE&strokeWidth=1" alt="Pablo Martínez Fernández — Where radar hardware meets clean software"/>
 </p>
 
-<!-- Foto personal (recuerda sustituir por el enlace directo a la imagen: https://i.imgur.com/XXXXXXX.jpg) -->
-<p align="center">
-  <img src="https://imgur.com/a/XMXTpbk" width="180" alt="Foto de Pablo Martínez Fernández"/>
-</p>
+<table align="center" border="0">
+<tr>
+<td width="200" align="center" valign="middle">
+  <img src="https://i.imgur.com/lF7pKXW.jpeg" width="180" alt="Pablo Martínez Fernández"/>
+</td>
+<td valign="middle">
 
-<!-- Titular animado -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Firmware+%26+Embedded+Systems+%7C+Radar%2C+Defense+%26+RF;Full+Stack+Engineer+%7C+Java+%2B+Spring+Boot+%2B+Angular;FPGA+%28Xilinx+VIO%29+%7C+ECSS+%26+MIL-STD-883" alt="Especialidades de Pablo"/>
-</p>
+### 👋 Hi, I'm Pablo
+**Test-automation & embedded software engineer @ Indra — Defence & Radar.**
 
-<!-- Badges dinámicos de GitHub + enfoque profesional -->
+I write the software that talks to RF hardware: Python automation that measures, calibrates and validates radar equipment, FPGA-side instrumentation, and the HMIs and web platforms people use to drive it.
+
+📡 7+ years across **RF hardware → firmware → full-stack software**<br/>
+🏭 Defence · Aerospace · Naval · Anti-drone · Public sector · Healthcare<br/>
+📍 Cantabria / Madrid, Spain · 🇪🇸 Spanish · 🇬🇧 English<br/>
+🎓 B.Sc. Computer Engineering (in progress, UDIMA)
+
+</td>
+</tr>
+</table>
+
 <p align="center">
-  <a href="https://github.com/pablomtecnologia">
-    <img src="https://img.shields.io/github/followers/pablomtecnologia?label=Seguidores&style=for-the-badge&color=0284C7&labelColor=0F172A" alt="Seguidores en GitHub"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=820&lines=%3E+Automating+radar+%26+RF+test+benches+in+Python;%3E+FPGA+instrumentation+with+Xilinx+VIO+%2F+Vivado;%3E+HMIs+for+measurement+equipment+(LabVIEW+%E2%86%92+Python+%E2%86%92+Web);%3E+Java+%2B+Spring+Boot+%2B+Angular+in+production;%3E+Hardware+that+works.+Software+that+lasts." alt="Typing animation with Pablo's specialties"/>
   </a>
-  <a href="https://github.com/pablomtecnologia?tab=repositories">
-    <img src="https://img.shields.io/github/stars/pablomtecnologia?affiliations=OWNER&label=Stars&style=for-the-badge&color=2563EB&labelColor=0F172A" alt="Stars en GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Radar%20%7C%20Firmware%20%7C%20Full%20Stack-0EA5E9?style=for-the-badge&labelColor=0F172A" alt="Enfoque profesional"/>
-  <img src="https://img.shields.io/badge/Standards-ECSS%20%7C%20MIL--STD--883-1E293B?style=for-the-badge&labelColor=0F172A" alt="Normativas"/>
-</p>
-
----
-
-## 👨‍💻 Sobre mí
-
-Ingeniero en formación y desarrollador especializado en la intersección entre **sistemas electrónicos críticos, radares, radiofrecuencia (RF) y desarrollo de software empresarial**. Actualmente trabajo en **Indra** en el desarrollo de firmware, automatización de pruebas e instrumentación para sistemas críticos de defensa y radar (como el **radar de pulsos PSSR2D** y el módulo **STU**), tras haber construido y validado hardware RF para sectores aeronáutico, naval y anti-dron, y desarrollado aplicaciones web/backend para administración pública y salud.
-
-> **Propuesta de valor:** unir precisión de laboratorio, automatización de validación y cumplimiento normativo exigente con arquitecturas de software limpias, escalables y mantenibles.
-
----
-
-## 🏢 Experiencia profesional
-
-| Etapa | Organización & Rol | Highlights clave | Stack / Normativa |
-| :--- | :--- | :--- | :--- |
-| **2025 – Actualidad** | **Indra**<br>*Desarrollador de Firmware / Sistemas Embebidos* | Desarrollo y validación de firmware para sistemas críticos de radar y defensa (**PSSR2D**, módulo **STU**); automatización de calibración y pruebas sobre cadenas RF e instrumentación de laboratorio. | `Python` `FPGA` `Xilinx VIO` `Instrumentación RF` `Unix/Cygwin` |
-| **2024 – 2025** | **LKS NEXT**<br>*Programador Full Stack* | Desarrollo de soluciones digitales en transformación digital, modernización de plataformas y optimización de lógica de negocio. | `Java` `Spring Boot` `Angular` `SQL` `Docker` |
-| **2019 – 2024** | **Erzia Technologies**<br>*Diseño y Construcción de Sistemas RF* | Diseño, aprovisionamiento y construcción de electrónica RF para sectores aeronáutico y naval (cliente principal: **Hensoldt**); programación de control y validación técnica. | `RF` `ECSS` `MIL-STD-883` `Integración HW/SW` |
-| **2022** | **Arquimea**<br>*SkyBlock Anti-Drone System* | Diseño electrónico, selección de componentes, ensamblaje de prototipos funcionales y validación en pruebas de campo. | `RF` `Electrónica` `Sistemas Tácticos` |
-| **2017 – 2018** | **Clipeo Telecom**<br>*Proyectos de Telecomunicaciones* | Planes de medición de campos electromagnéticos de alta precisión para el Ministerio de Industria. | `Telecomunicaciones` `Instrumentación RF` |
-
----
-
-## 🚀 Proyectos destacados
-
-### 🎯 Indra — Radar de Pulsos PSSR2D & Automatización de Pruebas *(Actualidad)*
-Participación en el desarrollo, integración y validación en torno al **radar de pulsos PSSR2D** y sistemas asociados de defensa.
-* Automatización de secuencias de medida, calibración y verificación de parámetros sobre hardware e instrumentación de laboratorio.
-* Depuración a bajo nivel y análisis de comportamiento de señal para garantizar fiabilidad en entornos críticos.
-* **Stack:** `Python` · `Sistemas Radar / RF` · `Automatización de Test` · `Firmware / Hardware-in-the-Loop`
-
-### 🛰️ Indra — INDRA_STU (Signal Terminal Unit Control)
-Control, calibración y automatización de pruebas del firmware del módulo **STU** (*Signal Terminal Unit*).
-* Ajuste preciso de potencia de salida hacia $+21\text{ dBm}$ en `J2` y control dinámico de atenuadores (`ATT_TXFI` y `ATT_TXDRIVE`).
-* Monitorización de señales internas mediante analizadores lógicos virtuales.
-* **Stack:** `Python` · `FPGAs (Xilinx VIO)` · `Firmware` · `Cygwin`
-
-### 🏥 LKS NEXT / Osakidetza — Aplicaciones Hospitalarias Internas *(2024–2025)*
-Desarrollo de herramientas administrativas internas para gestión hospitalaria en Osakidetza, automatizando procesos clínicos y protegiendo datos sensibles con foco en escalabilidad y alta disponibilidad.
-* **Stack:** `Java` · `Spring Boot` · `SQL` · `Clean Architecture`
-
-### 🌍 Sodercan — Plataforma de Ayudas Públicas *(2024–2025)*
-Desarrollo y optimización de la plataforma oficial de tramitación de ayudas públicas en Cantabria, con formularios dinámicos complejos, validación en tiempo real y flujos seguros.
-* **Stack:** `Angular` · `.NET` · `SQL Server` · `OAuth2`
-
-### 🏀 FantasyBasket — Simulador NBA Fantasy
-Motor de mercado dinámico con intercambios en tiempo real, gamificación por niveles e integración con **Odoo ERP** mediante API REST para canje automático de recompensas.
-* **Stack:** `Angular` · `Spring Boot` · `Odoo REST API` · `Docker` · `JWT` · `AWS`
-
-### 📚 Biblioteca Digital — Gestión de Préstamos y Devoluciones
-Sistema de reserva y préstamo online con control de vencimientos, **firma biométrica digital** en devoluciones y generación dinámica de justificantes en PDF.
-* **Stack:** `Angular` · `.NET` · `SQL Server` · `iText PDF`
-
-### 🏀 SP Basket Pioneers — Web Inclusiva *(2023–Actualidad)*
-Desarrollo, despliegue y mantenimiento continuo de la web oficial de una escuela inclusiva de baloncesto, priorizando accesibilidad y usabilidad.
-* **Stack:** `HTML` · `CSS` · `Angular`
-
-### 🛡️ Arquimea — SkyBlock Anti-Drone System *(2022)*
-Codiseño y ensamblaje de un sistema portátil de interferencia táctica orientado a la neutralización de canales de mando, vídeo y GNSS.
-* **Stack:** `RF` · `Diseño Electrónico` · `Integración HW/SW`
-
----
-
-## ⚡ Habilidades técnicas
-
-### 🔧 Firmware, Radar, RF & Sistemas Embebidos
-![Xilinx](https://img.shields.io/badge/Xilinx-VIO%20%7C%20Vivado-FF6600?style=flat-square&logo=xilinx&logoColor=white)
-![FPGA](https://img.shields.io/badge/FPGA-Desarrollo%20%26%20Validación-7C3AED?style=flat-square)
-![RF](https://img.shields.io/badge/Radar%20%26%20RF-Defensa%20%7C%20Aeroespacial%20%7C%20Naval-0284C7?style=flat-square)
-![Cygwin](https://img.shields.io/badge/Cygwin-Unix%20Environment-1E293B?style=flat-square&logo=linux&logoColor=white)
-
-### 💻 Backend, Frontend & Plataformas
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL%20%2F%20SQL%20Server-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
----
-
-## 📊 Actividad en GitHub
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pablomtecnologia&theme=tokyonight&hide_border=true" alt="Racha de contribuciones en GitHub"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pablomtecnologia&theme=tokyonight" alt="Resumen de perfil de GitHub"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pablomtecnologia&theme=tokyonight" alt="Lenguajes principales por commits"/>
+  <img src="https://komarev.com/ghpvc/?username=pablomtecnologia&label=Profile%20views&color=0369A1&style=for-the-badge&labelColor=020617" alt="Profile views"/>
+  <a href="https://github.com/pablomtecnologia?tab=followers"><img src="https://img.shields.io/github/followers/pablomtecnologia?label=Followers&style=for-the-badge&color=0369A1&labelColor=020617&logo=github" alt="Followers"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-22C55E?style=for-the-badge&labelColor=020617" alt="Open to opportunities"/>
+  <img src="https://img.shields.io/badge/Sector-Defence%20%26%20Aerospace-0EA5E9?style=for-the-badge&labelColor=020617" alt="Defence & Aerospace"/>
+</p>
+
+<!-- Contact badges: uncomment and fill in your real links
+<p align="center">
+  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:TU-EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://TU-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
+-->
+
+---
+
+## 🧬 `whoami`
+
+```python
+from dataclasses import dataclass, field
+
+@dataclass
+class Engineer:
+    name: str = "Pablo Martínez Fernández"
+    role: str = "Test Automation & Embedded Software Engineer"
+    company: str = "Indra — Defence & Radar Systems"
+    based_in: tuple = ("Cantabria", "Madrid", "Spain")
+
+    daily_driver: list = field(default_factory=lambda: [
+        "Python test & calibration automation for radar / RF hardware",
+        "FPGA debugging & live signal probing (Xilinx VIO, Vivado)",
+        "Lab instrumentation control: signal generators, analyzers, power meters",
+    ])
+    also_ships: list = field(default_factory=lambda: [
+        "Java · Spring Boot · Angular · .NET · SQL · Docker · AWS",
+        "HMIs for measurement equipment (LabVIEW → Python → Web)",
+    ])
+    standards: tuple = ("ECSS", "MIL-STD-883")
+    superpower: str = "Speaks both oscilloscope and REST API"
+
+    def value(self) -> str:
+        return ("Lab-grade precision + automated validation + strict compliance, "
+                "delivered through clean, maintainable software.")
+
+me = Engineer()
+```
+
+---
+
+## 🛰️ Career as a commit history
+
+```mermaid
+%%{init: { 'theme': 'dark', 'gitGraph': { 'mainBranchName': 'career', 'showCommitLabel': true } } }%%
+gitGraph
+    commit id: "2017 · Clipeo Telecom · EMF measurement"
+    branch rf-hardware
+    checkout rf-hardware
+    commit id: "2019 · Erzia · RF systems"
+    commit id: "LabVIEW HMIs for test"
+    commit id: "2022 · Arquimea · SkyBlock"
+    checkout career
+    merge rf-hardware id: "HW + SW mindset"
+    branch software
+    checkout software
+    commit id: "2024 · LKS NEXT · Full Stack"
+    commit id: "Osakidetza · Sodercan"
+    checkout career
+    merge software id: "Full picture"
+    commit id: "2025 · Indra · Radar" type: HIGHLIGHT tag: "now"
+```
+
+---
+
+## 🏢 Experience
+
+<table>
+<tr>
+<td width="140"><b>2025 — Now</b></td>
+<td>
+<img src="https://img.shields.io/badge/Indra-Defence%20%26%20Radar-0369A1?style=flat-square&labelColor=020617"/>
+<br/><b>Embedded / Test Automation Software Engineer</b>
+<ul>
+<li>Python automation for measurement, calibration and verification of radar and RF equipment (incl. a pulse radar program and its signal units).</li>
+<li>FPGA-side debugging and live signal monitoring with Xilinx VIO; low-level analysis of signal behaviour.</li>
+<li>Driving lab instrumentation end-to-end to cut manual test time and make results reproducible.</li>
+</ul>
+<code>Python</code> <code>FPGA</code> <code>Xilinx VIO</code> <code>RF instrumentation</code> <code>HIL testing</code> <code>Unix/Cygwin</code>
+</td>
+</tr>
+<!-- TTI: rellena las fechas y descomenta
+<tr>
+<td width="140"><b>20XX — 20XX</b></td>
+<td>
+<img src="https://img.shields.io/badge/TTI-RF%20%26%20Microwave-0369A1?style=flat-square&labelColor=020617"/>
+<br/><b>Test Software Developer</b>
+<ul><li>HMI development for equipment measurement and test with LabVIEW.</li></ul>
+<code>LabVIEW</code> <code>RF test</code> <code>Instrumentation</code>
+</td>
+</tr>
+-->
+<tr>
+<td><b>2024 — 2025</b></td>
+<td>
+<img src="https://img.shields.io/badge/LKS%20NEXT-Digital%20Transformation-0369A1?style=flat-square&labelColor=020617"/>
+<br/><b>Full Stack Developer</b>
+<ul>
+<li>Internal hospital-management tools for <b>Osakidetza</b> (Basque Health Service): process automation and protection of sensitive data.</li>
+<li>Public-grant platform for <b>Sodercan</b> (Government of Cantabria): complex dynamic forms, real-time validation, OAuth2 flows.</li>
+</ul>
+<code>Java</code> <code>Spring Boot</code> <code>Angular</code> <code>.NET</code> <code>SQL Server</code> <code>Docker</code> <code>Clean Architecture</code>
+</td>
+</tr>
+<tr>
+<td><b>2019 — 2024</b></td>
+<td>
+<img src="https://img.shields.io/badge/Erzia%20Technologies-Aerospace%20%26%20Naval%20RF-0369A1?style=flat-square&labelColor=020617"/>
+<br/><b>RF Systems Design, Build & Test</b>
+<ul>
+<li>Design, procurement and build of RF electronics for aerospace and naval customers (main customer: <b>Hensoldt</b>).</li>
+<li>LabVIEW HMIs for equipment measurement; control programming and technical validation to <b>ECSS</b> and <b>MIL-STD-883</b>.</li>
+</ul>
+<code>RF</code> <code>LabVIEW</code> <code>ECSS</code> <code>MIL-STD-883</code> <code>HW/SW integration</code>
+</td>
+</tr>
+<tr>
+<td><b>2022</b></td>
+<td>
+<img src="https://img.shields.io/badge/Arquimea-SkyBlock%20Anti--Drone-0369A1?style=flat-square&labelColor=020617"/>
+<br/><b>Electronics — Counter-UAS system</b>
+<ul><li>Electronic design, component selection, prototype assembly and field validation of a portable counter-drone system.</li></ul>
+<code>RF</code> <code>Electronics</code> <code>Field testing</code>
+</td>
+</tr>
+<tr>
+<td><b>2017 — 2018</b></td>
+<td>
+<img src="https://img.shields.io/badge/Clipeo%20Telecom-Telecommunications-0369A1?style=flat-square&labelColor=020617"/>
+<br/><b>Telecom Projects</b>
+<ul><li>High-precision electromagnetic-field measurement campaigns for Spain's Ministry of Industry.</li></ul>
+<code>Telecom</code> <code>RF measurement</code>
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,spring,angular,ts,js,cs,dotnet,html,css&perline=10" alt="Languages & frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,git,githubactions,mysql,postgres,vscode,idea&perline=9" alt="Tools & platforms"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Xilinx-Vivado%20%7C%20VIO-E01F27?style=for-the-badge&logo=xilinx&logoColor=white" alt="Xilinx"/>
+  <img src="https://img.shields.io/badge/FPGA-Debug%20%26%20Validation-7C3AED?style=for-the-badge" alt="FPGA"/>
+  <img src="https://img.shields.io/badge/LabVIEW-HMI%20%26%20Test-FFDB00?style=for-the-badge&labelColor=1F2937" alt="LabVIEW"/>
+  <img src="https://img.shields.io/badge/RF-Radar%20%7C%20EW%20%7C%20Telecom-0284C7?style=for-the-badge" alt="RF"/>
+  <img src="https://img.shields.io/badge/Standards-ECSS%20%7C%20MIL--STD--883-1E293B?style=for-the-badge" alt="Standards"/>
+</p>
+
+<details>
+<summary><b>📋 Full skills matrix (click to expand)</b></summary>
+<br/>
+
+| Domain | Skills |
+| :--- | :--- |
+| **Test automation & instrumentation** | Python test benches, instrument control (signal generators, spectrum analyzers, power meters), calibration routines, Hardware-in-the-Loop, data logging & reporting |
+| **Embedded / FPGA** | Xilinx Vivado, VIO live probing, firmware validation, low-level signal debugging |
+| **RF & electronics** | RF chain design & build, attenuator / gain control, EMF measurement, prototype assembly, field testing |
+| **HMI** | LabVIEW front panels for test equipment, Python GUIs, Angular web HMIs |
+| **Backend** | Java 17+, Spring Boot, REST APIs, JWT / OAuth2, .NET, Clean Architecture |
+| **Frontend** | Angular, TypeScript, HTML/CSS, accessible UI |
+| **Data & DevOps** | SQL Server, PostgreSQL, MySQL, Docker, AWS, Git, CI/CD |
+| **Quality & compliance** | ECSS, MIL-STD-883, traceable test procedures |
+
+</details>
+
+---
+
+## 🚀 Featured work
+
+<p align="center">
+  <a href="https://github.com/pablomtecnologia/INDRARISE-Distribucion"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=INDRARISE-Distribucion&theme=tokyonight&hide_border=true&bg_color=020617" alt="INDRARISE-Distribucion"/></a>
+  <a href="https://github.com/pablomtecnologia/Portfolio"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=Portfolio&theme=tokyonight&hide_border=true&bg_color=020617" alt="Portfolio"/></a>
+  <br/>
+  <a href="https://github.com/pablomtecnologia/pelones-cantabria"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=pelones-cantabria&theme=tokyonight&hide_border=true&bg_color=020617" alt="pelones-cantabria"/></a>
+  <a href="https://github.com/pablomtecnologia/SPBASKET"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=pablomtecnologia&repo=SPBASKET&theme=tokyonight&hide_border=true&bg_color=020617" alt="SPBASKET"/></a>
+</p>
+
+| | Project | What it does | Stack |
+| :---: | :--- | :--- | :--- |
+| 📡 | **Radar test automation** · *Indra* | Automated measurement, calibration and parameter verification on radar hardware and lab instrumentation. | `Python` `FPGA` `Xilinx VIO` `HIL` |
+| 🛡️ | **SkyBlock Counter-UAS** · *Arquimea* | Portable counter-drone system: electronics co-design, prototype build and field validation. | `RF` `Electronics` |
+| 🏥 | **Hospital admin tools** · *Osakidetza* | Internal tools automating clinical-admin processes with sensitive-data protection. | `Java` `Spring Boot` `SQL` |
+| 🌍 | **Public grants platform** · *Sodercan* | Official platform for public-grant applications in Cantabria, dynamic forms and secure flows. | `Angular` `.NET` `SQL Server` `OAuth2` |
+| 🏀 | **FantasyBasket** | NBA fantasy simulator: live trading market, level-based gamification, Odoo ERP integration for reward redemption. | `Angular` `Spring Boot` `Odoo REST` `JWT` `Docker` `AWS` |
+| 📚 | **Digital Library** | Online booking & lending with due-date control, biometric signature on returns and dynamic PDF receipts. | `Angular` `.NET` `SQL Server` `iText` |
+| 🏀 | **SP Basket Pioneers** | Website for an inclusive basketball school, built and maintained since 2023 with an accessibility focus. | `HTML` `CSS` `Angular` |
+| 🤝 | **Pelones Cantabria** | Website for the Pelones Cantabria association. | `JavaScript` |
+
+---
+
+## 📊 GitHub analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pablomtecnologia&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=020617&rank_icon=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablomtecnologia&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=020617" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pablomtecnologia&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="Contribution streak"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pablomtecnologia&bg_color=020617&color=7DD3FC&line=22D3EE&point=E0F2FE&area=true&area_color=0369A1&hide_border=true&custom_title=Contribution%20signal%20%E2%80%94%20last%2031%20days" alt="Contribution activity graph"/>
+</p>
+
+<!-- Snake: generated by .github/workflows/snake.yml into the "output" branch -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pablomtecnologia/pablomtecnologia/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pablomtecnologia/pablomtecnologia/output/github-snake.svg"/>
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/pablomtecnologia/pablomtecnologia/output/github-snake-dark.svg"/>
+  </picture>
 </p>
 
 ---
 
-## 🎓 Formación académica
+## 🧭 How I work
 
-* **Grado en Ingeniería Informática** *(cursando)*
-* **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)** *(2023–2025)*
-* **CFGS Mantenimiento Electrónico** *(2021–2023)*
-* **Grado en Ingeniería Electrónica Industrial y Automática** *(Etapa — Univ. de Cantabria)*
-* **Especialización en Seguridad de Aplicaciones Web (SAW)**
-* **Grado Elemental de Piano** — *Conservatorio Jesús de Monasterio*
+<table>
+<tr>
+<td width="25%" align="center">🎯<br/><b>Measure first</b><br/><sub>If it isn't measured, it isn't validated.</sub></td>
+<td width="25%" align="center">🤖<br/><b>Automate the boring</b><br/><sub>A test run twice becomes a script.</sub></td>
+<td width="25%" align="center">📐<br/><b>Standards as design input</b><br/><sub>Compliance built in, not bolted on.</sub></td>
+<td width="25%" align="center">🧱<br/><b>Clean architecture</b><br/><sub>Software the next engineer can own.</sub></td>
+</tr>
+</table>
+
+---
+
+## 🎓 Education
+
+| | |
+| :--- | :--- |
+| 🎓 **B.Sc. Computer Engineering** | UDIMA · *in progress* |
+| 💻 **HND Multiplatform App Development (DAM)** | 2023 – 2025 |
+| 🌐 **HND Web App Development (DAW)** | |
+| 🔌 **HND Electronic Maintenance** | 2021 – 2023 |
+| ⚙️ **Industrial Electronics & Automation Engineering** | University of Cantabria · *partial* |
+| 🔐 **Web Application Security (SAW)** | Specialisation |
+| 🎹 **Elementary Piano Degree** | Conservatorio Jesús de Monasterio |
+
+---
+
+<details>
+<summary><b>🇪🇸 Resumen en español</b></summary>
+<br/>
+
+Soy **Pablo Martínez Fernández**, ingeniero de software de automatización de pruebas y sistemas embebidos en **Indra** (Defensa y Radar). Desarrollo en Python la automatización de medida, calibración y validación de equipos radar y RF, depuro sobre FPGA con Xilinx VIO y construyo HMIs y plataformas web.
+
+Vengo del hardware: más de 7 años pasando por **diseño y construcción RF** (Erzia/Hensoldt, Arquimea SkyBlock), **HMIs de medida en LabVIEW** y **desarrollo full stack** (Java, Spring Boot, Angular, .NET) para Osakidetza y el Gobierno de Cantabria. Estudio Ingeniería Informática en la UDIMA.
+
+**Busco** proyectos donde el hardware crítico y el software bien hecho se encuentren: automatización de pruebas, HMI, sistemas embebidos y defensa/aeroespacial.
+
+</details>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,40:0369A1,75:0B1E3F,100:020617&height=120&section=footer" alt=""/>
+</p>
