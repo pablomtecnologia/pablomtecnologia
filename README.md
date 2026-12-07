@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=%E2%96%B8+Calibrating+the+PSSR2D+pulse+radar+in+Python;%E2%96%B8+Leveling+RF+output+to+%2B21+dBm+on+the+STU+module;%E2%96%B8+Probing+FPGA+signals+live+with+Xilinx+VIO;%E2%96%B8+Built+RF+hardware+for+Hensoldt+(ECSS+%7C+MIL-STD-883);%E2%96%B8+Shipped+Java+%2B+Angular+apps+for+public+health;%E2%96%B8+Hardware+that+works.+Software+that+lasts." alt="Typing animation with Pablo's specialties"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=%E2%96%B8+Automating+defence+radar+calibration+in+Python;%E2%96%B8+Closed-loop+RF+calibration+on+radar+hardware;%E2%96%B8+Probing+FPGA+signals+live+with+Xilinx+VIO;%E2%96%B8+Built+RF+hardware+for+Hensoldt+(ECSS+%7C+MIL-STD-883);%E2%96%B8+Shipped+Java+%2B+Angular+apps+for+public+health;%E2%96%B8+Hardware+that+works.+Software+that+lasts." alt="Typing animation with Pablo's specialties"/>
   </a>
 </p>
 
@@ -34,9 +34,9 @@
 </td>
 <td valign="middle">
 
-### 👋 Hi, I'm Pablo — the engineer who speaks both *oscilloscope* and *REST API*.
+### 👋 Hi, I'm Pablo — I build the software that tests, calibrates and controls radar hardware.
 
-I work at **Indra** on **firmware, test automation and instrumentation for critical defence radar systems**, including the **PSSR2D pulse radar** and its **STU (Signal Terminal Unit)** module.
+I work at **Indra** on **firmware, test automation and instrumentation for critical defence radar systems**, including **pulse radar programs** and their **RF signal units**.
 
 Before that I **designed, built and validated RF hardware** for aerospace, naval and counter-drone programs (main customer: **Hensoldt**), and **shipped enterprise web platforms** for public health and regional government.
 
@@ -66,9 +66,9 @@ Before that I **designed, built and validated RF hardware** for aerospace, naval
 <tr>
 <td width="50%" valign="top">
 
-📡 **Radar test automation at Indra** — automated measurement, calibration and parameter-verification sequences for the **PSSR2D pulse radar**.
+📡 **Radar test automation at Indra** — automated measurement, calibration and parameter-verification sequences for **defence pulse radar systems**.
 
-🎚️ **Closed-loop RF power leveling** — precise output leveling to **+21 dBm at J2** on the STU module with dynamic control of the **`ATT_TXFI`** and **`ATT_TXDRIVE`** attenuators.
+🎚️ **Automated RF calibration** — closed-loop output-power calibration with dynamic attenuator control, turning manual bench adjustments into repeatable, traceable scripts.
 
 🔬 **FPGA visibility** — live monitoring of internal signals with **Xilinx VIO** virtual logic analyzers for low-level debugging.
 
@@ -124,7 +124,7 @@ flowchart LR
     B["🔧 <b>2019</b><br/>Erzia Technologies<br/><i>RF systems · Hensoldt · LabVIEW HMIs</i>"]:::rf
     C["🛡️ <b>2022</b><br/>Arquimea<br/><i>SkyBlock counter-UAS</i>"]:::rf
     D["💻 <b>2024</b><br/>LKS NEXT<br/><i>Full Stack · Osakidetza · Sodercan</i>"]:::sw
-    E["📡 <b>2025 → now</b><br/>Indra<br/><i>PSSR2D radar · STU firmware</i>"]:::now
+    E["📡 <b>2025 → now</b><br/>Indra<br/><i>Defence radar · test automation</i>"]:::now
     A --> B --> C --> D --> E
     classDef rf  fill:#0B1E3F,stroke:#22D3EE,color:#FFFFFF,stroke-width:1px
     classDef sw  fill:#0369A1,stroke:#22D3EE,color:#FFFFFF,stroke-width:1px
@@ -140,9 +140,9 @@ flowchart LR
 <img src="https://img.shields.io/badge/Indra-Defence%20%26%20Radar%20Systems-0369A1?style=flat-square&labelColor=020617"/>
 <br/><b>Firmware / Embedded Systems & Test Automation Engineer</b>
 <ul>
-<li>Development and validation of firmware for <b>critical defence radar systems</b>: <b>PSSR2D pulse radar</b> and the <b>STU (Signal Terminal Unit)</b> module.</li>
+<li>Development and validation of firmware for <b>critical defence radar systems</b>, including pulse radar programs and their RF signal units.</li>
 <li>Automation of <b>calibration, measurement and verification</b> sequences across RF chains and laboratory instrumentation.</li>
-<li>Closed-loop output-power leveling to <b>+21 dBm at J2</b> and dynamic attenuator control (<code>ATT_TXFI</code>, <code>ATT_TXDRIVE</code>).</li>
+<li>Closed-loop <b>RF output-power calibration</b> with dynamic attenuator control, fully scripted and traceable.</li>
 <li>Live FPGA signal monitoring with <b>Xilinx VIO</b> and low-level signal-behaviour analysis for reliability in critical environments.</li>
 <li>Python interfaces that drive equipment end-to-end, cutting manual test time and making results reproducible.</li>
 </ul>
@@ -213,11 +213,13 @@ flowchart LR
 
 ## 🚀 Featured projects
 
-### 🎯 Indra · PSSR2D Pulse Radar — Test & Calibration Automation `ACTIVE`
-Development, integration and validation around the **PSSR2D pulse radar** and associated defence systems.
+### 🎯 Indra · Defence Pulse Radar — Test, Calibration & Firmware Automation `ACTIVE`
+Development, integration and validation of firmware and test tooling for **critical defence radar systems**.
 - ⚙️ Automated measurement, calibration and parameter-verification sequences on hardware and lab instrumentation.
 - 🔍 Low-level debugging and signal-behaviour analysis to guarantee reliability in critical environments.
-- 🧪 Hardware-in-the-Loop approach: the same scripts that develop the firmware also validate it.
+- 🎚️ Closed-loop RF power calibration with dynamic attenuator control.
+- 📈 Internal signal monitoring with **virtual logic analyzers (Xilinx VIO)**.
+- 🧪 Hardware-in-the-Loop testing against real radar hardware.
 
 <details>
 <summary><b>🔬 Technical deep dive — test-bench architecture</b></summary>
@@ -235,43 +237,33 @@ flowchart LR
       PM["Power meter"]
     end
     subgraph DUT["📡 Radar hardware (DUT)"]
-      STU["STU module"] --> FPGA["FPGA · Xilinx VIO"]
+      SU["RF signal unit"] --> FPGA["FPGA · Xilinx VIO"]
     end
     L <--> LAB
     L <--> DUT
     LAB <--> DUT
     classDef box fill:#0B1E3F,stroke:#22D3EE,color:#FFFFFF
-    class S,L,R,G,SA,PM,STU,FPGA box
+    class S,L,R,G,SA,PM,SU,FPGA box
 ```
 
 </details>
 
 `Python` · `Radar / RF systems` · `Test automation` · `Firmware` · `Hardware-in-the-Loop`
 
----
-
-### 🛰️ Indra · STU (Signal Terminal Unit) — Firmware Control & Power Leveling
-Control, calibration and test automation of the **STU** module firmware.
-- 🎚️ Precise output-power adjustment towards **+21 dBm at `J2`**.
-- 🔁 Dynamic control of the **`ATT_TXFI`** and **`ATT_TXDRIVE`** attenuators in a closed loop.
-- 📈 Internal signal monitoring through **virtual logic analyzers (Xilinx VIO)**.
-
 <details>
-<summary><b>🔬 Technical deep dive — power-leveling loop</b></summary>
+<summary><b>🔬 Technical deep dive — automated RF calibration loop</b></summary>
 <br/>
 
 ```mermaid
 flowchart LR
-    M["📏 Measure output power at J2"] --> C{"|P − 21 dBm| ≤ tolerance?"}
-    C -- "No" --> A["🎚️ Adjust ATT_TXFI / ATT_TXDRIVE"] --> M
-    C -- "Yes" --> V["✅ Verify via Xilinx VIO & log result"]
+    M["📏 Measure output power"] --> C{"Within spec?"}
+    C -- "No" --> A["🎚️ Adjust attenuation"] --> M
+    C -- "Yes" --> V["✅ Verify on FPGA (VIO) & log"]
     classDef box fill:#0B1E3F,stroke:#22D3EE,color:#FFFFFF
     class M,C,A,V box
 ```
 
 </details>
-
-`Python` · `FPGA (Xilinx VIO)` · `Firmware` · `Cygwin`
 
 ---
 
@@ -433,7 +425,7 @@ Website for the Pelones Cantabria association. → [pelones-cantabria](https://g
 <summary><b>🇪🇸 Resumen en español</b></summary>
 <br/>
 
-Soy **Pablo Martínez Fernández**. Trabajo en **Indra** en firmware, automatización de pruebas e instrumentación para sistemas críticos de defensa y radar, como el **radar de pulsos PSSR2D** y el módulo **STU**: calibración automatizada en Python, nivelado de potencia RF y depuración sobre FPGA con Xilinx VIO.
+Soy **Pablo Martínez Fernández**. Trabajo en **Indra** en firmware, automatización de pruebas e instrumentación para sistemas críticos de defensa y radar, como radares de pulsos y sus unidades de señal RF: calibración automatizada en Python, calibración de potencia RF y depuración sobre FPGA con Xilinx VIO.
 
 Antes **diseñé, construí y validé electrónica RF** para programas aeronáuticos y navales (cliente principal: **Hensoldt**) bajo **ECSS** y **MIL-STD-883**, participé en el sistema anti-dron **SkyBlock** de Arquimea y desarrollé **aplicaciones full stack** (Java, Spring Boot, Angular, .NET) para **Osakidetza** y **Sodercan**. Estudio Ingeniería Informática en la UDIMA.
 
